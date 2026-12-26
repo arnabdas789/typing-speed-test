@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Typing Speed Test</title><style>body{font-family:sans-serif;background:#111;color:#fff;padding:20px;text-align:center}button,input,select,textarea{padding:14px;border:none;border-radius:14px;font-size:16px;margin:5px}button{background:#00c853;color:#fff;font-weight:bold}#out{font-size:28px;margin:20px;color:#00e676}</style></head><body>
+<h1>Typing Speed Test</h1><p id="txt">the quick brown fox jumps over the lazy dog</p>
+<textarea id="inp" rows="3" cols="32" placeholder="Yaha type karo..." oninput="chk()"></textarea>
+<div id="out"></div><button onclick="location.reload()">Restart</button><p>By Arnab Das</p>
+<script>let t=0;function chk(){if(!t)t=Date.now();if(inp.value.trim()==txt.textContent){let s=(Date.now()-t)/1000;out.textContent=Math.round(9/(s/60))+' WPM'}}</script></body></html>
