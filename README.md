@@ -1,10 +1,25 @@
-# typing-speed-test
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/typing-speed-test/
+# ⚡ Typing Speed Test
+### Typing speed test in WPM built with JavaScript
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/typing-speed-test/)
+<p>
+  <a href="https://arnabdas789.github.io/typing-speed-test/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-Built with HTML, CSS & JavaScript by Arnab Das.
+</div>
 
-## Demo
-https://arnabdas789.github.io/typing-speed-test/
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/typing-speed-test/](https://arnabdas789.github.io/typing-speed-test/)
+- **Source Code:** [https://github.com/arnabdas789/typing-speed-test](https://github.com/arnabdas789/typing-speed-test)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
